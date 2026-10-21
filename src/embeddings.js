@@ -57,6 +57,8 @@ export function cosineToScore(cos, calibration = DEFAULT_SEMANTIC_CALIBRATION) {
       const fraction = (cos - xs[lower]) / (xs[upper] - xs[lower]);
       t = ys[lower] + fraction * (ys[upper] - ys[lower]);
     }
+    const ceiling = ys[ys.length - 1];
+    if (ceiling > 0) t /= ceiling;
   }
   return Math.round(Math.max(0, Math.min(1, t)) * 100);
 }
