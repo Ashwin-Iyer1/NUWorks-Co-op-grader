@@ -1,6 +1,6 @@
 # NUCoop website and interactive explorer
 
-[Try the job explorer](https://nucoop.app/demo/) · [Read the case study](https://ashwiniyer.com/projects/nucoop) · [Visit NUCoop](https://nucoop.app/)
+[Try the job explorer](https://fine-tuned-resume-grading-model.vercel.app/) · [Read the case study](https://ashwiniyer.com/projects/nucoop) · [Visit NUCoop](https://nucoop.app/)
 
 This branch (`chrome-extension-site`) contains the NUCoop website and a portable product demo. Try the extension's real lexical matcher with fictional jobs and editable sample résumés: filter opportunities, inspect skill evidence and gaps, compare roles, and export a shortlist. No account or installation is required.
 
